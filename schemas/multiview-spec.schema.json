@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rimdevtools.local/rimrig3to2/multiview-spec.schema.json",
+  "title": "RimRig3To2 Hard-Surface Building & Vehicle Multi-View Sprite Spec",
+  "type": "object",
+  "required": ["jobId", "blendFile", "outputDir"],
+  "properties": {
+    "jobId": { "type": "string", "minLength": 1 },
+    "blendFile": { "type": "string", "description": "Absolute or project-relative path to the frozen .blend file" },
+    "outputDir": { "type": "string", "description": "Output directory for 1024x1024 RGBA raw source sprites and manifest" },
+    "resolutionPx": { "type": "integer", "const": 1024, "default": 1024 },
+    "exportAsymmetricWest": {
+      "type": "boolean",
+      "default": true,
+      "description": "True when left/right vehicle weapons or armor are asymmetric; false for symmetric 3-view (south/east/north)"
+    },
+    "exportTopDown90Modular": {
+      "type": "boolean",
+      "default": true,
+      "description": "Export 90-deg pure top-down North-up full and sub-assembly layers (Hull / Turret / MainGun)"
+    },
+    "camera": {
+      "type": "object",
+      "properties": {
+        "target45": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+        "orthoScale45M": { "type": "number", "exclusiveMinimum": 0 },
+        "orthoScale90M": { "type": "number", "exclusiveMinimum": 0 },
+        "center90XY": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+        "minBorderMarginPx": { "type": "integer", "minimum": 16, "default": 42 }
+      },
+      "additionalProperties": false
+    },
+    "freestyle": {
+      "type": "object",
+      "properties": {
+        "outerThicknessPx": { "type": "number", "default": 4.2 },
+        "innerThicknessPx": { "type": "number", "default": 1.12 },
+        "creaseAngleDeg": { "type": "number", "default": 144.0 },
+        "excludeFloorCollection": { "type": "string", "default": "98_Floor_NoOutline" }
+      },
+      "additionalProperties": false
+    },
+    "modularGroups": {
+      "type": "object",
+      "properties": {
+        "turretCollection": { "type": "string", "default": "04_Upper_Turret_Weapons" },
+        "mainGunPrefixes": { "type": "array", "items": { "type": "string" } },
+        "pivots90": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["centerXY", "orthoScaleM"],
+            "properties": {
+              "centerXY": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+              "orthoScaleM": { "type": "number", "exclusiveMinimum": 0 }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "cockpitSeatSplit": {
+      "type": "object",
+      "required": ["enabled", "seatAnchor3d", "cockpitInnerClearX"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "seatAnchor3d": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+        "cockpitInnerClearX": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+        "seatObjectPrefixes": { "type": "array", "items": { "type": "string" } },
+        "backrestPrefixes": { "type": "array", "items": { "type": "string" } },
+        "pawn2dTryOn": {
+          "type": "object",
+          "properties": {
+            "southPng": { "type": "string" },
+            "eastPng": { "type": "string" },
+            "northPng": { "type": "string" },
+            "targetSeatedHeightPx": { "type": "number", "default": 138.0 }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

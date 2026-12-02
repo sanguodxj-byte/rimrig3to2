@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rimrig3to2/job-spec.schema.json",
+  "title": "RimRig3To2JobSpec",
+  "type": "object",
+  "required": ["jobId", "defName", "source", "projection", "clips"],
+  "properties": {
+    "jobId": { "type": "string", "minLength": 1 },
+    "defName": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$" },
+    "label": { "type": "string" },
+    "texFolderPath": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {
+        "mode": { "enum": ["glb_asset", "biomechanical_procedural"] },
+        "assetId": { "type": "string" },
+        "customGlbPath": { "type": "string" },
+        "speciesId": { "enum": ["dog", "cat", "lion", "tiger", "gorilla"] },
+        "targetHeightM": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "projection": {
+      "type": "object",
+      "required": ["metersPerCell", "textureResolution", "axialDrawSizeCells", "limbDrawSizeCells"],
+      "properties": {
+        "metersPerCell": { "type": "number", "exclusiveMinimum": 0 },
+        "textureResolution": { "enum": [256, 512, 1024] },
+        "axialDrawSizeCells": { "type": "number", "exclusiveMinimum": 0 },
+        "limbDrawSizeCells": { "type": "number", "exclusiveMinimum": 0 },
+        "cameraTiltDeg": { "type": "number", "minimum": 0, "maximum": 89.5 },
+        "baseRootLayerOffset": { "type": "number" },
+        "layerSpan": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "clips": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["animId", "durationTicks", "sampleSteps"],
+        "properties": {
+          "animId": { "type": "string" },
+          "sourceClipName": { "type": "string" },
+          "gaitId": {
+            "enum": [
+              "neutral_stand",
+              "walk_4beat",
+              "trot_diagonal",
+              "gallop_rotary",
+              "feline_stalk",
+              "predator_pounce",
+              "gorilla_knuckle_walk",
+              "gorilla_crutch_trot",
+              "gorilla_crutch_gallop"
+            ]
+          },
+          "durationTicks": { "type": "integer", "minimum": 10 },
+          "sampleSteps": { "type": "integer", "minimum": 4 },
+          "loop": { "type": "boolean" }
+        }
+      }
+    },
+    "outputDir": { "type": "string" }
+  }
+}

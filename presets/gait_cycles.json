@@ -1,0 +1,56 @@
+{
+  "neutral_stand": {
+    "id": "neutral_stand",
+    "cyclic": true,
+    "dutyFactor": 1.0,
+    "footfallOffsets": { "LH": 0.0, "LF": 0.0, "RH": 0.0, "RF": 0.0 }
+  },
+  "walk_4beat": {
+    "id": "walk_4beat",
+    "cyclic": true,
+    "dutyFactor": 0.68,
+    "footfallOffsets": { "LH": 0.0, "LF": 0.25, "RH": 0.5, "RF": 0.75 }
+  },
+  "trot_diagonal": {
+    "id": "trot_diagonal",
+    "cyclic": true,
+    "dutyFactor": 0.46,
+    "footfallOffsets": { "LF": 0.0, "RH": 0.0, "RF": 0.5, "LH": 0.5 }
+  },
+  "gallop_rotary": {
+    "id": "gallop_rotary",
+    "cyclic": true,
+    "dutyFactor": 0.32,
+    "footfallOffsets": { "LF": 0.04, "RF": 0.18, "RH": 0.54, "LH": 0.68 }
+  },
+  "feline_stalk": {
+    "id": "feline_stalk",
+    "cyclic": true,
+    "dutyFactor": 0.76,
+    "footfallOffsets": { "LH": 0.0, "LF": 0.25, "RH": 0.5, "RF": 0.75 }
+  },
+  "predator_pounce": {
+    "id": "predator_pounce",
+    "cyclic": false,
+    "dutyFactor": 0.22,
+    "footfallOffsets": { "LH": 0.0, "RH": 0.04, "LF": 0.48, "RF": 0.52 }
+  },
+  "gorilla_knuckle_walk": {
+    "id": "gorilla_knuckle_walk",
+    "cyclic": true,
+    "dutyFactor": 0.67,
+    "footfallOffsets": { "LH": 0.0, "RF": 0.22, "RH": 0.5, "LF": 0.72 }
+  },
+  "gorilla_crutch_trot": {
+    "id": "gorilla_crutch_trot",
+    "cyclic": true,
+    "dutyFactor": 0.48,
+    "footfallOffsets": { "LF": 0.0, "RH": 0.04, "RF": 0.5, "LH": 0.54 }
+  },
+  "gorilla_crutch_gallop": {
+    "id": "gorilla_crutch_gallop",
+    "cyclic": true,
+    "dutyFactor": 0.38,
+    "footfallOffsets": { "LF": 0.0, "RF": 0.19, "LH": 0.53, "RH": 0.65 }
+  }
+}

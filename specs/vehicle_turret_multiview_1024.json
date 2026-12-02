@@ -1,0 +1,44 @@
+{
+  "jobId": "un_leopard_rig_multiview_1024",
+  "blendFile": "D:/123/blender-rt/work/un_armor_rig/UN_Armor_Rig.blend",
+  "outputDir": "output/un_leopard_rig_multiview_1024",
+  "resolutionPx": 1024,
+  "exportAsymmetricWest": true,
+  "exportTopDown90Modular": true,
+  "camera": {
+    "target45": [0.0, -0.45, 1.25],
+    "orthoScale45M": 4.56,
+    "orthoScale90M": 3.84,
+    "center90XY": [0.0, -0.50],
+    "minBorderMarginPx": 42
+  },
+  "freestyle": {
+    "outerThicknessPx": 4.2,
+    "innerThicknessPx": 1.12,
+    "creaseAngleDeg": 144.0,
+    "excludeFloorCollection": "98_Floor_NoOutline"
+  },
+  "modularGroups": {
+    "turretCollection": "04_Upper_Turret_Weapons",
+    "mainGunPrefixes": [
+      "Barrel",
+      "EvacCollar",
+      "GunCradle",
+      "GunBreech",
+      "GunRecoil",
+      "LeopardGunMantletRotor"
+    ],
+    "pivots90": {
+      "hull": { "centerXY": [0.0, 0.04], "orthoScaleM": 2.80 },
+      "turret": { "centerXY": [0.0, 0.54], "orthoScaleM": 2.60 },
+      "mainGun": { "centerXY": [-0.38, -0.02], "orthoScaleM": 4.80 }
+    }
+  },
+  "cockpitSeatSplit": {
+    "enabled": true,
+    "seatAnchor3d": [0.025, -0.02, 1.008],
+    "cockpitInnerClearX": [-0.145, 0.195],
+    "seatObjectPrefixes": ["Seat", "CockpitControl"],
+    "backrestPrefixes": ["OperatorBackrest"]
+  }
+}

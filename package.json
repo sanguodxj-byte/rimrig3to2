@@ -1,0 +1,24 @@
+{
+  "name": "rimrig3to2",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Headless 3D-to-2D RimWorld projection engine: 3D skeletal rig/animation mapper and hard-surface building/vehicle multi-view 1024x1024 RGBA sprite pipeline",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/rig3to2.test.ts"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/three": "^0.174.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.2"
+  }
+}

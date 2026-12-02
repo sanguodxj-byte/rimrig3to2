@@ -1,0 +1,36 @@
+{
+  "jobId": "zinogre_m2m_dog_walk",
+  "defName": "GCF_Rig_Zinogre",
+  "label": "雷狼龙猎犬模板重定向骨架（四拍漫步）",
+  "source": {
+    "mode": "glb_asset",
+    "assetId": "m2m_dog",
+    "targetHeightM": 3.2
+  },
+  "projection": {
+    "metersPerCell": 0.92,
+    "textureResolution": 512,
+    "axialDrawSizeCells": 3.427438,
+    "limbDrawSizeCells": 1.798347,
+    "cameraTiltDeg": 22
+  },
+  "externalTargetRig": {
+    "rigXmlPath": "D:/rimmod/[GCF]Zinogre/1.7/Defs/GiantRig_Zinogre.xml",
+    "texRootDir": "D:/rimmod/[GCF]Zinogre/1.7/Textures",
+    "offlineExporterExePath": "D:/rimmod/[GCF]Zinogre/Work/production_v7/ExternalPreview/Exporter/bin/Release/net10.0/Exporter.exe",
+    "renderGif": true,
+    "renderClips": [
+      "Walk"
+    ]
+  },
+  "clips": [
+    {
+      "animId": "Walk",
+      "sourceClipName": "Walk",
+      "durationTicks": 48,
+      "sampleSteps": 48,
+      "loop": true
+    }
+  ],
+  "outputDir": "output/zinogre_m2m_dog_walk"
+}

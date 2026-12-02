@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0.0",
+  "animals": [
+    {
+      "id": "quaternius_wolf",
+      "file": "assets/skeletons/quaternius_wolf.glb",
+      "bytes": 380140,
+      "sha256Prefix": "11ea14b60a0d",
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Animated Animals",
+      "jointCount": 51,
+      "targetHeightM": 0.92,
+      "defaultClip": "AnimalArmature|Idle",
+      "relatedSpecies": "dog",
+      "usesExternalM2mClips": false
+    },
+    {
+      "id": "quaternius_husky",
+      "file": "assets/skeletons/quaternius_husky.glb",
+      "bytes": 353192,
+      "sha256Prefix": "35385cc637ac",
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Animated Animals",
+      "jointCount": 49,
+      "targetHeightM": 0.86,
+      "defaultClip": "AnimalArmature|Idle",
+      "relatedSpecies": "dog",
+      "usesExternalM2mClips": false
+    },
+    {
+      "id": "quaternius_shiba",
+      "file": "assets/skeletons/quaternius_shiba.glb",
+      "bytes": 313492,
+      "sha256Prefix": "a554864f8a6a",
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Animated Animals",
+      "jointCount": 46,
+      "targetHeightM": 0.68,
+      "defaultClip": "AnimalArmature|Idle",
+      "relatedSpecies": "dog",
+      "usesExternalM2mClips": false
+    },
+    {
+      "id": "quaternius_stag",
+      "file": "assets/skeletons/quaternius_stag.glb",
+      "bytes": 360160,
+      "sha256Prefix": "0be14e95e1f8",
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Animated Animals",
+      "jointCount": 38,
+      "targetHeightM": 1.18,
+      "defaultClip": "AnimalArmature|Idle",
+      "relatedSpecies": "lion",
+      "usesExternalM2mClips": false
+    },
+    {
+      "id": "m2m_cat",
+      "file": "assets/skeletons/m2m_cat.glb",
+      "bytes": 15088,
+      "sha256Prefix": "658bb159ff97",
+      "license": "CC-BY-4.0 / MIT",
+      "source": "mesh2motion/mesh2motion-app",
+      "jointCount": 53,
+      "targetHeightM": 0.72,
+      "defaultClip": "Idle",
+      "relatedSpecies": "cat",
+      "usesExternalM2mClips": true
+    },
+    {
+      "id": "m2m_dog",
+      "file": "assets/skeletons/m2m_dog.glb",
+      "bytes": 15140,
+      "sha256Prefix": "ebdb01975083",
+      "license": "MIT / CC0",
+      "source": "mesh2motion/mesh2motion-app",
+      "jointCount": 53,
+      "targetHeightM": 0.84,
+      "defaultClip": "Idle",
+      "relatedSpecies": "dog",
+      "usesExternalM2mClips": true
+    },
+    {
+      "id": "m2m_fox",
+      "file": "assets/skeletons/m2m_fox.glb",
+      "bytes": 15172,
+      "sha256Prefix": "9435b17192c3",
+      "license": "MIT / CC0",
+      "source": "mesh2motion/mesh2motion-app",
+      "jointCount": 53,
+      "targetHeightM": 0.78,
+      "defaultClip": "Idle",
+      "relatedSpecies": "dog",
+      "usesExternalM2mClips": true
+    },
+    {
+      "id": "m2m_panda",
+      "file": "assets/skeletons/m2m_panda.glb",
+      "bytes": 15236,
+      "sha256Prefix": "252c14a6769a",
+      "license": "MIT / CC0",
+      "source": "mesh2motion/mesh2motion-app",
+      "jointCount": 53,
+      "targetHeightM": 0.88,
+      "defaultClip": "Idle",
+      "relatedSpecies": "tiger",
+      "usesExternalM2mClips": true
+    },
+    {
+      "id": "khronos_fox",
+      "file": "assets/skeletons/khronos_fox.glb",
+      "bytes": 58876,
+      "sha256Prefix": "91f26e81bebb",
+      "license": "CC0 / CC-BY-4.0",
+      "source": "KhronosGroup/glTF-Sample-Assets",
+      "jointCount": 24,
+      "targetHeightM": 0.76,
+      "defaultClip": "Survey",
+      "relatedSpecies": "dog",
+      "usesExternalM2mClips": false
+    }
+  ],
+  "externalAnimations": [
+    {
+      "id": "idle",
+      "clipName": "Idle",
+      "file": "assets/animations/idle.glb",
+      "bytes": 51848,
+      "sha256Prefix": "6abfe7a2200f",
+      "cyclic": true
+    },
+    {
+      "id": "idle_alert",
+      "clipName": "Idle Alert",
+      "file": "assets/animations/idle_alert.glb",
+      "bytes": 56188,
+      "sha256Prefix": "f2ab405bcfa8",
+      "cyclic": true
+    },
+    {
+      "id": "walk",
+      "clipName": "Walk",
+      "file": "assets/animations/walk.glb",
+      "bytes": 50524,
+      "sha256Prefix": "b04a819f2e14",
+      "cyclic": true
+    },
+    {
+      "id": "trot",
+      "clipName": "Trot",
+      "file": "assets/animations/trot.glb",
+      "bytes": 50452,
+      "sha256Prefix": "795b2dfbb7d3",
+      "cyclic": true
+    },
+    {
+      "id": "run",
+      "clipName": "Run",
+      "file": "assets/animations/run.glb",
+      "bytes": 49488,
+      "sha256Prefix": "8853fd67185d",
+      "cyclic": true
+    },
+    {
+      "id": "sneak",
+      "clipName": "Sneak",
+      "file": "assets/animations/sneak.glb",
+      "bytes": 52100,
+      "sha256Prefix": "6c3665ebeff2",
+      "cyclic": true
+    },
+    {
+      "id": "jump",
+      "clipName": "Jump",
+      "file": "assets/animations/jump.glb",
+      "bytes": 54952,
+      "sha256Prefix": "9755e0a8dd2e",
+      "cyclic": false
+    },
+    {
+      "id": "bite",
+      "clipName": "Bite",
+      "file": "assets/animations/bite.glb",
+      "bytes": 51148,
+      "sha256Prefix": "611ab2f14f62",
+      "cyclic": false
+    }
+  ]
+}

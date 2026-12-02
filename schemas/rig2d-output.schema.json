@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rimrig3to2/rig2d-output.schema.json",
+  "title": "RimRig3To2OutputBundle",
+  "type": "object",
+  "required": ["jobId", "defName", "rig2d", "animations2d", "heightLayerReport", "audit", "files"],
+  "properties": {
+    "jobId": { "type": "string" },
+    "defName": { "type": "string" },
+    "rig2d": {
+      "type": "object",
+      "required": ["facing", "silhouetteLayerOffset", "nodes", "skinnedMeshes"],
+      "properties": {
+        "facing": { "const": "North" },
+        "silhouetteLayerOffset": { "type": "number" },
+        "nodes": { "type": "array" },
+        "skinnedMeshes": { "type": "array" }
+      }
+    },
+    "animations2d": { "type": "array" },
+    "heightLayerReport": { "type": "object" },
+    "audit": {
+      "type": "object",
+      "required": ["passed", "checks", "metrics"],
+      "properties": {
+        "passed": { "type": "boolean" },
+        "checks": { "type": "array" },
+        "metrics": { "type": "object" }
+      }
+    },
+    "files": {
+      "type": "object",
+      "required": ["rigJson", "animJson", "layerHeightJson", "rigXml", "animXml", "previewSvg", "auditJson"]
+    }
+  }
+}

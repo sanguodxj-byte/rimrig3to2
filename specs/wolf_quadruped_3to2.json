@@ -1,0 +1,47 @@
+{
+  "jobId": "wolf_quadruped_3to2",
+  "defName": "GCF_Rig_TimberWolf",
+  "label": "Timber Wolf 3D-to-2D TopDown Rig",
+  "texFolderPath": "Things/Pawn/Animal/TimberWolf",
+  "source": {
+    "mode": "glb_asset",
+    "assetId": "quaternius_wolf",
+    "targetHeightM": 0.92
+  },
+  "projection": {
+    "metersPerCell": 0.65,
+    "textureResolution": 512,
+    "axialDrawSizeCells": 2.4,
+    "limbDrawSizeCells": 1.35
+  },
+  "clips": [
+    {
+      "animId": "Idle",
+      "sourceClipName": "AnimalArmature|Idle",
+      "durationTicks": 120,
+      "sampleSteps": 24,
+      "loop": true
+    },
+    {
+      "animId": "Walk",
+      "sourceClipName": "AnimalArmature|Walk",
+      "durationTicks": 60,
+      "sampleSteps": 24,
+      "loop": true
+    },
+    {
+      "animId": "Run",
+      "sourceClipName": "AnimalArmature|Gallop",
+      "durationTicks": 42,
+      "sampleSteps": 24,
+      "loop": true
+    },
+    {
+      "animId": "Attack",
+      "sourceClipName": "AnimalArmature|Attack",
+      "durationTicks": 48,
+      "sampleSteps": 24,
+      "loop": false
+    }
+  ]
+}

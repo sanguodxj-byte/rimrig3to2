@@ -1,0 +1,11 @@
+node_modules/
+dist/
+output/*
+!output/.gitkeep
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+*.tmp
+*.log
+.DS_Store

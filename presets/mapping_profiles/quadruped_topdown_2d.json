@@ -1,0 +1,34 @@
+{
+  "profileId": "quadruped_topdown_2d",
+  "facing": "North",
+  "silhouetteLayerOffset": -9.2,
+  "nodes": [
+    { "nodeId": "thorax_core", "parentId": null, "role": "axial", "sourceSlot": "q_thorax", "layerOffset": 1.5, "isLocomotionDrivePart": false, "isCoronalFlapHinge": true, "contributesToCollision": true },
+    { "nodeId": "lumbar", "parentId": "thorax_core", "role": "axial", "sourceSlot": "q_lumbar", "layerOffset": 0.6, "isLocomotionDrivePart": false, "isCoronalFlapHinge": false, "contributesToCollision": true },
+    { "nodeId": "pelvis", "parentId": "lumbar", "role": "axial", "sourceSlot": "q_pelvis", "layerOffset": -0.2, "isLocomotionDrivePart": false, "isCoronalFlapHinge": false, "contributesToCollision": true },
+    { "nodeId": "neck_base", "parentId": "thorax_core", "role": "axial", "sourceSlot": "q_cervical", "layerOffset": 2.3, "isLocomotionDrivePart": false, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "skull", "parentId": "neck_base", "role": "axial", "sourceSlot": "q_head", "layerOffset": 3.2, "isLocomotionDrivePart": false, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "tail_seg1", "parentId": "pelvis", "role": "tail", "sourceSlot": "q_tail1", "layerOffset": -0.9, "isLocomotionDrivePart": false, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "tail_seg2", "parentId": "tail_seg1", "role": "tail", "sourceSlot": "q_tail2", "layerOffset": -1.5, "isLocomotionDrivePart": false, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "tail_tip", "parentId": "tail_seg2", "role": "tail", "sourceSlot": "q_tail3", "layerOffset": -2.1, "isLocomotionDrivePart": false, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "fore_upper_left", "parentId": "thorax_core", "role": "forelimb_left", "sourceSlot": "q_humerusL", "layerOffset": -0.8, "isLocomotionDrivePart": true, "isCoronalFlapHinge": true, "contributesToCollision": false },
+    { "nodeId": "fore_lower_left", "parentId": "fore_upper_left", "role": "forelimb_left", "sourceSlot": "q_radiusL", "layerOffset": -1.45, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "fore_paw_left", "parentId": "fore_lower_left", "role": "forelimb_left", "sourceSlot": "q_forePawL", "layerOffset": -2.1, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "fore_upper_right", "parentId": "thorax_core", "role": "forelimb_right", "sourceSlot": "q_humerusR", "layerOffset": -0.7, "isLocomotionDrivePart": true, "isCoronalFlapHinge": true, "contributesToCollision": false },
+    { "nodeId": "fore_lower_right", "parentId": "fore_upper_right", "role": "forelimb_right", "sourceSlot": "q_radiusR", "layerOffset": -1.35, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "fore_paw_right", "parentId": "fore_lower_right", "role": "forelimb_right", "sourceSlot": "q_forePawR", "layerOffset": -2.0, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "hind_thigh_left", "parentId": "pelvis", "role": "hindlimb_left", "sourceSlot": "q_femurL", "layerOffset": -1.2, "isLocomotionDrivePart": true, "isCoronalFlapHinge": true, "contributesToCollision": false },
+    { "nodeId": "hind_shin_left", "parentId": "hind_thigh_left", "role": "hindlimb_left", "sourceSlot": "q_tibiaL", "layerOffset": -1.85, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "hind_paw_left", "parentId": "hind_shin_left", "role": "hindlimb_left", "sourceSlot": "q_hindPawL", "layerOffset": -2.5, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "hind_thigh_right", "parentId": "pelvis", "role": "hindlimb_right", "sourceSlot": "q_femurR", "layerOffset": -1.1, "isLocomotionDrivePart": true, "isCoronalFlapHinge": true, "contributesToCollision": false },
+    { "nodeId": "hind_shin_right", "parentId": "hind_thigh_right", "role": "hindlimb_right", "sourceSlot": "q_tibiaR", "layerOffset": -1.75, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false },
+    { "nodeId": "hind_paw_right", "parentId": "hind_shin_right", "role": "hindlimb_right", "sourceSlot": "q_hindPawR", "layerOffset": -2.4, "isLocomotionDrivePart": true, "isCoronalFlapHinge": false, "contributesToCollision": false }
+  ],
+  "skinnedMeshGroups": [
+    { "meshId": "Axial", "anchorBoneId": "thorax_core", "layerOffset": 4.2, "memberBoneIds": ["thorax_core", "lumbar", "pelvis", "neck_base", "skull", "tail_seg1", "tail_seg2", "tail_tip"] },
+    { "meshId": "Fore_left", "anchorBoneId": "fore_upper_left", "layerOffset": 2.8, "memberBoneIds": ["fore_upper_left", "fore_lower_left", "fore_paw_left"] },
+    { "meshId": "Fore_right", "anchorBoneId": "fore_upper_right", "layerOffset": 2.9, "memberBoneIds": ["fore_upper_right", "fore_lower_right", "fore_paw_right"] },
+    { "meshId": "Hind_left", "anchorBoneId": "hind_thigh_left", "layerOffset": 2.0, "memberBoneIds": ["hind_thigh_left", "hind_shin_left", "hind_paw_left"] },
+    { "meshId": "Hind_right", "anchorBoneId": "hind_thigh_right", "layerOffset": 2.1, "memberBoneIds": ["hind_thigh_right", "hind_shin_right", "hind_paw_right"] }
+  ]
+}
